@@ -1,4 +1,4 @@
-# YK02 remote protocol (as decoded)
+# YK02 remote protocol (as decoded from Bayside Archer Fan/Light Combo)
 
 ## Radio and timing
 
