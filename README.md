@@ -11,8 +11,8 @@ ESPHome based smart ceiling fan and light control via 433Mhz radio in Home Assis
 An ESP32 with a CC1101 433 MHz radio module acts as a gateway between Home Assistant and the ceiling fan. It emulates the fan's handheld remote, so there is no modification to the fan and no mains wiring. The original remote keeps working.
 
 ```
-Home Assistant <--Wi-Fi--> ESP32 + CC1101 ~~433.92 MHz~~ --> Fan controller
-                          ~~433.92 MHz~~ Handheld remote -->
+Home Assistant <--Wi-Fi--> ESP32 + CC1101  433.92MHz--> Fan and Light
+                           Handheld remote 433.92MHz--> Controller
 ```
 
 - **Sending:** the ESP32 builds the same code the remote would send and transmits it through the CC1101.
